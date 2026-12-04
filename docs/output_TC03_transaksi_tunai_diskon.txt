@@ -1,0 +1,134 @@
+==============================================================================
+                  SISTEM MANAJEMEN TOKO RETAIL (TR) BANDUNG
+==============================================================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                           TRANSAKSI PENJUALAN BARU
+==============================================================================
+
+Keranjang masih kosong.
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Beras Premium 5kg | Rp78.000 | stok: 25
+Masukkan jumlah: [OK] 2 x Beras Premium 5kg masuk keranjang.
+
+--- Keranjang ---
+P002  Beras Premium 5kg          2 x   Rp78.000 =    Rp156.000
+Subtotal sementara: Rp156.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Mie Instan Goreng | Rp3.500 | stok: 120
+Masukkan jumlah: [OK] 5 x Mie Instan Goreng masuk keranjang.
+
+--- Keranjang ---
+P002  Beras Premium 5kg          2 x   Rp78.000 =    Rp156.000
+P001  Mie Instan Goreng          5 x    Rp3.500 =     Rp17.500
+Subtotal sementara: Rp173.500
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal): ----------------------------------------
+Subtotal      : Rp173.500
+Diskon (5%)   : -Rp8.675
+TOTAL BAYAR   : Rp164.825
+----------------------------------------
+Info diskon: belanja >= Rp100.000 diskon 5%, >= Rp200.000 diskon 10%.
+Metode pembayaran:
+  1. Tunai
+  2. Transfer bank
+  0. Batalkan transaksi
+Pilih metode: Masukkan uang yang diterima (Rp): [!] Pembayaran gagal: Uang kurang Rp64.825 dari total tagihan Rp164.825.
+    Silakan ulangi pembayaran.
+Metode pembayaran:
+  1. Tunai
+  2. Transfer bank
+  0. Batalkan transaksi
+Pilih metode: Masukkan uang yang diterima (Rp): [OK] Transaksi berhasil! Berikut struknya:
+
+============================================
+          TOKO RETAIL (TR) BANDUNG
+       Jl. Asia Afrika No. 1, Bandung
+============================================
+No. Transaksi : TRX-0001
+Tanggal       : 04-12-2026 19:31:20
+--------------------------------------------
+Beras Premium 5kg
+  2 x Rp78.000                     Rp156.000
+Mie Instan Goreng
+  5 x Rp3.500                       Rp17.500
+--------------------------------------------
+Subtotal                           Rp173.500
+Diskon (5%)                         -Rp8.675
+TOTAL                              Rp164.825
+--------------------------------------------
+Metode Bayar                           Tunai
+Uang Diterima                      Rp200.000
+Kembalian                           Rp35.175
+============================================
+     Terima kasih atas kunjungan Anda!
+============================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                             DAFTAR SEMUA PRODUK
+==============================================================================
+ID    | Nama Produk              | Kategori        |        Harga |  Stok
+------------------------------------------------------------------------------
+P001  | Mie Instan Goreng        | Makanan         |      Rp3.500 |   115
+P002  | Beras Premium 5kg        | Makanan         |     Rp78.000 |    23
+P003  | Gula Pasir 1kg           | Makanan         |     Rp17.500 |    40
+P004  | Minyak Goreng 2L         | Makanan         |     Rp38.000 |     8
+P005  | Roti Tawar               | Makanan         |     Rp16.000 |    15
+P006  | Air Mineral 600ml        | Minuman         |      Rp4.000 |   200
+P007  | Teh Kemasan 350ml        | Minuman         |      Rp5.000 |    60
+P008  | Kopi Sachet (isi 10)     | Minuman         |     Rp15.000 |    30
+P009  | Susu UHT 1L              | Minuman         |     Rp19.500 |     6
+P010  | Sabun Cuci Piring 800ml  | Alat Kebersihan |     Rp14.000 |    35
+P011  | Deterjen Bubuk 1kg       | Alat Kebersihan |     Rp22.000 |    20
+P012  | Pembersih Lantai 1L      | Alat Kebersihan |     Rp18.500 |     5
+P013  | Sapu Ijuk                | Alat Kebersihan |     Rp25.000 |    12
+P014  | Lampu LED 10W            | Elektronik      |     Rp32.000 |    18
+P015  | Baterai AA (isi 4)       | Elektronik      |     Rp24.000 |     9
+P016  | Kabel Roll 5m            | Elektronik      |     Rp65.000 |     7
+P017  | Setrika Listrik          | Elektronik      |    Rp175.000 |     4
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: Terima kasih telah menggunakan sistem TR. Sampai jumpa!

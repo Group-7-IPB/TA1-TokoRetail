@@ -1,0 +1,66 @@
+==============================================================================
+                  SISTEM MANAJEMEN TOKO RETAIL (TR) BANDUNG
+==============================================================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: [!] Input harus berupa angka bulat. Silakan coba lagi.
+Pilih menu: [!] Menu tidak tersedia. Pilih 0 - 9.
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                                 CARI PRODUK
+==============================================================================
+1. Berdasarkan nama
+2. Berdasarkan kategori
+Pilih cara pencarian: [!] Pilihan harus antara 1 sampai 2.
+Pilih cara pencarian: Masukkan kata kunci: [!] Input tidak boleh kosong.
+Masukkan kata kunci: Ditemukan 1 produk untuk kata kunci "sabun":
+ID    | Nama Produk              | Kategori        |        Harga |  Stok
+------------------------------------------------------------------------------
+P010  | Sabun Cuci Piring 800ml  | Alat Kebersihan |     Rp14.000 |    35
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: Terima kasih telah menggunakan sistem TR. Sampai jumpa!

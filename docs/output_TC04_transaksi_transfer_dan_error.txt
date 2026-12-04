@@ -1,0 +1,111 @@
+==============================================================================
+                  SISTEM MANAJEMEN TOKO RETAIL (TR) BANDUNG
+==============================================================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                           TRANSAKSI PENJUALAN BARU
+==============================================================================
+
+Keranjang masih kosong.
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal): [!] Produk dengan ID 'P999' tidak ditemukan.
+
+Keranjang masih kosong.
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Setrika Listrik | Rp175.000 | stok: 4
+Masukkan jumlah: [!] Stok Setrika Listrik tidak cukup. Tersedia: 4 unit, diminta: 10 unit.
+
+Keranjang masih kosong.
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Setrika Listrik | Rp175.000 | stok: 4
+Masukkan jumlah: [OK] 2 x Setrika Listrik masuk keranjang.
+
+--- Keranjang ---
+P017  Setrika Listrik            2 x  Rp175.000 =    Rp350.000
+Subtotal sementara: Rp350.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal): Masukkan kode produk yang akan dihapus: [!] Produk dengan ID 'P001' tidak ada di keranjang.
+
+--- Keranjang ---
+P017  Setrika Listrik            2 x  Rp175.000 =    Rp350.000
+Subtotal sementara: Rp350.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal): ----------------------------------------
+Subtotal      : Rp350.000
+Diskon (10%)  : -Rp35.000
+TOTAL BAYAR   : Rp315.000
+----------------------------------------
+Info diskon: belanja >= Rp100.000 diskon 5%, >= Rp200.000 diskon 10%.
+Metode pembayaran:
+  1. Tunai
+  2. Transfer bank
+  0. Batalkan transaksi
+Pilih metode: Pilih bank tujuan:
+  1. BCA
+  2. Mandiri
+  3. BNI
+  4. BRI
+Pilih bank: Silakan minta pelanggan transfer Rp315.000 ke rekening toko di BCA.
+Apakah transfer sudah diterima? (y/n): [!] Pembayaran gagal: Transfer belum dikonfirmasi diterima.
+    Silakan ulangi pembayaran.
+Metode pembayaran:
+  1. Tunai
+  2. Transfer bank
+  0. Batalkan transaksi
+Pilih metode: Pilih bank tujuan:
+  1. BCA
+  2. Mandiri
+  3. BNI
+  4. BRI
+Pilih bank: Silakan minta pelanggan transfer Rp315.000 ke rekening toko di BCA.
+Apakah transfer sudah diterima? (y/n): [OK] Transaksi berhasil! Berikut struknya:
+
+============================================
+          TOKO RETAIL (TR) BANDUNG
+       Jl. Asia Afrika No. 1, Bandung
+============================================
+No. Transaksi : TRX-0001
+Tanggal       : 04-12-2026 19:31:20
+--------------------------------------------
+Setrika Listrik
+  2 x Rp175.000                    Rp350.000
+--------------------------------------------
+Subtotal                           Rp350.000
+Diskon (10%)                       -Rp35.000
+TOTAL                              Rp315.000
+--------------------------------------------
+Metode Bayar                        Transfer
+Bank                                     BCA
+No. Referensi                   TF-BCA-00001
+Jumlah Transfer                    Rp315.000
+============================================
+     Terima kasih atas kunjungan Anda!
+============================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: Terima kasih telah menggunakan sistem TR. Sampai jumpa!

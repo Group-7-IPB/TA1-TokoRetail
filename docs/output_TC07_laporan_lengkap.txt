@@ -1,0 +1,395 @@
+==============================================================================
+                  SISTEM MANAJEMEN TOKO RETAIL (TR) BANDUNG
+==============================================================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                           TRANSAKSI PENJUALAN BARU
+==============================================================================
+
+Keranjang masih kosong.
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Mie Instan Goreng | Rp3.500 | stok: 120
+Masukkan jumlah: [OK] 10 x Mie Instan Goreng masuk keranjang.
+
+--- Keranjang ---
+P001  Mie Instan Goreng         10 x    Rp3.500 =     Rp35.000
+Subtotal sementara: Rp35.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Air Mineral 600ml | Rp4.000 | stok: 200
+Masukkan jumlah: [OK] 6 x Air Mineral 600ml masuk keranjang.
+
+--- Keranjang ---
+P001  Mie Instan Goreng         10 x    Rp3.500 =     Rp35.000
+P006  Air Mineral 600ml          6 x    Rp4.000 =     Rp24.000
+Subtotal sementara: Rp59.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal): ----------------------------------------
+Subtotal      : Rp59.000
+Diskon (0%)   : -Rp0
+TOTAL BAYAR   : Rp59.000
+----------------------------------------
+Info diskon: belanja >= Rp100.000 diskon 5%, >= Rp200.000 diskon 10%.
+Metode pembayaran:
+  1. Tunai
+  2. Transfer bank
+  0. Batalkan transaksi
+Pilih metode: Masukkan uang yang diterima (Rp): [OK] Transaksi berhasil! Berikut struknya:
+
+============================================
+          TOKO RETAIL (TR) BANDUNG
+       Jl. Asia Afrika No. 1, Bandung
+============================================
+No. Transaksi : TRX-0001
+Tanggal       : 04-12-2026 19:31:21
+--------------------------------------------
+Mie Instan Goreng
+  10 x Rp3.500                      Rp35.000
+Air Mineral 600ml
+  6 x Rp4.000                       Rp24.000
+--------------------------------------------
+Subtotal                            Rp59.000
+Diskon (0%)                             -Rp0
+TOTAL                               Rp59.000
+--------------------------------------------
+Metode Bayar                           Tunai
+Uang Diterima                      Rp100.000
+Kembalian                           Rp41.000
+============================================
+     Terima kasih atas kunjungan Anda!
+============================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                           TRANSAKSI PENJUALAN BARU
+==============================================================================
+
+Keranjang masih kosong.
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Mie Instan Goreng | Rp3.500 | stok: 110
+Masukkan jumlah: [OK] 4 x Mie Instan Goreng masuk keranjang.
+
+--- Keranjang ---
+P001  Mie Instan Goreng          4 x    Rp3.500 =     Rp14.000
+Subtotal sementara: Rp14.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Susu UHT 1L | Rp19.500 | stok: 6
+Masukkan jumlah: [OK] 6 x Susu UHT 1L masuk keranjang.
+
+--- Keranjang ---
+P001  Mie Instan Goreng          4 x    Rp3.500 =     Rp14.000
+P009  Susu UHT 1L                6 x   Rp19.500 =    Rp117.000
+Subtotal sementara: Rp131.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Baterai AA (isi 4) | Rp24.000 | stok: 9
+Masukkan jumlah: [OK] 3 x Baterai AA (isi 4) masuk keranjang.
+
+--- Keranjang ---
+P001  Mie Instan Goreng          4 x    Rp3.500 =     Rp14.000
+P009  Susu UHT 1L                6 x   Rp19.500 =    Rp117.000
+P015  Baterai AA (isi 4)         3 x   Rp24.000 =     Rp72.000
+Subtotal sementara: Rp203.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal): ----------------------------------------
+Subtotal      : Rp203.000
+Diskon (10%)  : -Rp20.300
+TOTAL BAYAR   : Rp182.700
+----------------------------------------
+Info diskon: belanja >= Rp100.000 diskon 5%, >= Rp200.000 diskon 10%.
+Metode pembayaran:
+  1. Tunai
+  2. Transfer bank
+  0. Batalkan transaksi
+Pilih metode: Pilih bank tujuan:
+  1. BCA
+  2. Mandiri
+  3. BNI
+  4. BRI
+Pilih bank: Silakan minta pelanggan transfer Rp182.700 ke rekening toko di BNI.
+Apakah transfer sudah diterima? (y/n): [OK] Transaksi berhasil! Berikut struknya:
+
+============================================
+          TOKO RETAIL (TR) BANDUNG
+       Jl. Asia Afrika No. 1, Bandung
+============================================
+No. Transaksi : TRX-0002
+Tanggal       : 04-12-2026 19:31:21
+--------------------------------------------
+Mie Instan Goreng
+  4 x Rp3.500                       Rp14.000
+Susu UHT 1L
+  6 x Rp19.500                     Rp117.000
+Baterai AA (isi 4)
+  3 x Rp24.000                      Rp72.000
+--------------------------------------------
+Subtotal                           Rp203.000
+Diskon (10%)                       -Rp20.300
+TOTAL                              Rp182.700
+--------------------------------------------
+Metode Bayar                        Transfer
+Bank                                     BNI
+No. Referensi                   TF-BNI-00001
+Jumlah Transfer                    Rp182.700
+============================================
+     Terima kasih atas kunjungan Anda!
+============================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                           TRANSAKSI PENJUALAN BARU
+==============================================================================
+
+Keranjang masih kosong.
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal):   -> Air Mineral 600ml | Rp4.000 | stok: 194
+Masukkan jumlah: [OK] 2 x Air Mineral 600ml masuk keranjang.
+
+--- Keranjang ---
+P006  Air Mineral 600ml          2 x    Rp4.000 =      Rp8.000
+Subtotal sementara: Rp8.000
+Masukkan kode produk (0 = selesai, H = hapus item, X = batal): ----------------------------------------
+Subtotal      : Rp8.000
+Diskon (0%)   : -Rp0
+TOTAL BAYAR   : Rp8.000
+----------------------------------------
+Info diskon: belanja >= Rp100.000 diskon 5%, >= Rp200.000 diskon 10%.
+Metode pembayaran:
+  1. Tunai
+  2. Transfer bank
+  0. Batalkan transaksi
+Pilih metode: Masukkan uang yang diterima (Rp): [OK] Transaksi berhasil! Berikut struknya:
+
+============================================
+          TOKO RETAIL (TR) BANDUNG
+       Jl. Asia Afrika No. 1, Bandung
+============================================
+No. Transaksi : TRX-0003
+Tanggal       : 04-12-2026 19:31:21
+--------------------------------------------
+Air Mineral 600ml
+  2 x Rp4.000                        Rp8.000
+--------------------------------------------
+Subtotal                             Rp8.000
+Diskon (0%)                             -Rp0
+TOTAL                                Rp8.000
+--------------------------------------------
+Metode Bayar                           Tunai
+Uang Diterima                       Rp10.000
+Kembalian                            Rp2.000
+============================================
+     Terima kasih atas kunjungan Anda!
+============================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                          RINGKASAN PENJUALAN HARIAN
+==============================================================================
+Tanggal              : 04-12-2026
+Jumlah transaksi     : 3
+Total unit terjual   : 31
+Total diskon         : Rp20.300
+  - Pendapatan tunai : Rp67.000
+  - Pendapatan trf   : Rp182.700
+TOTAL PENDAPATAN     : Rp249.700
+Rata-rata/transaksi  : Rp83.233
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                    PRODUK DENGAN STOK MENIPIS (< 10 UNIT)
+==============================================================================
+ID    | Nama Produk              | Kategori        |        Harga |  Stok
+------------------------------------------------------------------------------
+P004  | Minyak Goreng 2L         | Makanan         |     Rp38.000 |     8
+P009  | Susu UHT 1L              | Minuman         |     Rp19.500 |     0
+P012  | Pembersih Lantai 1L      | Alat Kebersihan |     Rp18.500 |     5
+P015  | Baterai AA (isi 4)       | Elektronik      |     Rp24.000 |     6
+P016  | Kabel Roll 5m            | Elektronik      |     Rp65.000 |     7
+P017  | Setrika Listrik          | Elektronik      |    Rp175.000 |     4
+[i] Segera lakukan restock untuk 6 produk di atas.
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                              3 PRODUK TERLARIS
+==============================================================================
+No   | ID    | Nama Produk              | Kategori        | Terjual
+----------------------------------------------------------------------
+1    | P001  | Mie Instan Goreng        | Makanan         | 14 unit
+2    | P006  | Air Mineral 600ml        | Minuman         | 8 unit
+3    | P009  | Susu UHT 1L              | Minuman         | 6 unit
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                              RIWAYAT TRANSAKSI
+==============================================================================
+ID        | Waktu               |    Jumlah |         Total | Metode
+----------------------------------------------------------------------
+TRX-0001  | 04-12-2026 19:31:21 |   16 unit |      Rp59.000 | Tunai
+TRX-0002  | 04-12-2026 19:31:21 |   13 unit |     Rp182.700 | Transfer
+TRX-0003  | 04-12-2026 19:31:21 |    2 unit |       Rp8.000 | Tunai
+
+Masukkan ID transaksi untuk cetak ulang struk (0 = kembali): ============================================
+          TOKO RETAIL (TR) BANDUNG
+       Jl. Asia Afrika No. 1, Bandung
+============================================
+No. Transaksi : TRX-0002
+Tanggal       : 04-12-2026 19:31:21
+--------------------------------------------
+Mie Instan Goreng
+  4 x Rp3.500                       Rp14.000
+Susu UHT 1L
+  6 x Rp19.500                     Rp117.000
+Baterai AA (isi 4)
+  3 x Rp24.000                      Rp72.000
+--------------------------------------------
+Subtotal                           Rp203.000
+Diskon (10%)                       -Rp20.300
+TOTAL                              Rp182.700
+--------------------------------------------
+Metode Bayar                        Transfer
+Bank                                     BNI
+No. Referensi                   TF-BNI-00001
+Jumlah Transfer                    Rp182.700
+============================================
+     Terima kasih atas kunjungan Anda!
+============================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                              RIWAYAT TRANSAKSI
+==============================================================================
+ID        | Waktu               |    Jumlah |         Total | Metode
+----------------------------------------------------------------------
+TRX-0001  | 04-12-2026 19:31:21 |   16 unit |      Rp59.000 | Tunai
+TRX-0002  | 04-12-2026 19:31:21 |   13 unit |     Rp182.700 | Transfer
+TRX-0003  | 04-12-2026 19:31:21 |    2 unit |       Rp8.000 | Tunai
+
+Masukkan ID transaksi untuk cetak ulang struk (0 = kembali): [!] Transaksi dengan ID 'TRX-9999' tidak ditemukan.
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: Terima kasih telah menggunakan sistem TR. Sampai jumpa!

@@ -1,0 +1,150 @@
+==============================================================================
+                  SISTEM MANAJEMEN TOKO RETAIL (TR) BANDUNG
+==============================================================================
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                              TAMBAH PRODUK BARU
+==============================================================================
+Masukkan nama produk: Kategori:
+  1. Makanan
+  2. Minuman
+  3. Alat Kebersihan
+  4. Elektronik
+Pilih kategori: Masukkan harga (Rp): Masukkan stok awal: [OK] Produk berhasil ditambahkan:
+ID    | Nama Produk              | Kategori        |        Harga |  Stok
+P018  | Sikat Gigi               | Alat Kebersihan |     Rp12.000 |     5
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                    PRODUK DENGAN STOK MENIPIS (< 10 UNIT)
+==============================================================================
+ID    | Nama Produk              | Kategori        |        Harga |  Stok
+------------------------------------------------------------------------------
+P004  | Minyak Goreng 2L         | Makanan         |     Rp38.000 |     8
+P009  | Susu UHT 1L              | Minuman         |     Rp19.500 |     6
+P012  | Pembersih Lantai 1L      | Alat Kebersihan |     Rp18.500 |     5
+P015  | Baterai AA (isi 4)       | Elektronik      |     Rp24.000 |     9
+P016  | Kabel Roll 5m            | Elektronik      |     Rp65.000 |     7
+P017  | Setrika Listrik          | Elektronik      |    Rp175.000 |     4
+P018  | Sikat Gigi               | Alat Kebersihan |     Rp12.000 |     5
+[i] Segera lakukan restock untuk 7 produk di atas.
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                              TAMBAH STOK PRODUK
+==============================================================================
+Masukkan kode produk: Produk: Sikat Gigi | stok saat ini: 5
+Masukkan jumlah tambahan stok: [OK] Stok Sikat Gigi sekarang 25 unit.
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                              TAMBAH STOK PRODUK
+==============================================================================
+Masukkan kode produk: [!] Produk dengan ID 'P100' tidak ditemukan.
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: 
+==============================================================================
+                    PRODUK DENGAN STOK MENIPIS (< 10 UNIT)
+==============================================================================
+ID    | Nama Produk              | Kategori        |        Harga |  Stok
+------------------------------------------------------------------------------
+P004  | Minyak Goreng 2L         | Makanan         |     Rp38.000 |     8
+P009  | Susu UHT 1L              | Minuman         |     Rp19.500 |     6
+P012  | Pembersih Lantai 1L      | Alat Kebersihan |     Rp18.500 |     5
+P015  | Baterai AA (isi 4)       | Elektronik      |     Rp24.000 |     9
+P016  | Kabel Roll 5m            | Elektronik      |     Rp65.000 |     7
+P017  | Setrika Listrik          | Elektronik      |    Rp175.000 |     4
+[i] Segera lakukan restock untuk 6 produk di atas.
+
+=================== MENU UTAMA ===================
+ [Manajemen Produk]
+   1. Tampilkan semua produk
+   2. Cari produk (nama / kategori)
+   3. Tambah produk baru
+   4. Tambah stok produk (restock)
+ [Transaksi]
+   5. Transaksi penjualan baru
+   6. Riwayat transaksi & cetak ulang struk
+ [Laporan & Analitik]
+   7. Ringkasan penjualan harian
+   8. Produk dengan stok menipis (< 10)
+   9. 3 produk terlaris
+   0. Keluar
+==================================================
+Pilih menu: Terima kasih telah menggunakan sistem TR. Sampai jumpa!
