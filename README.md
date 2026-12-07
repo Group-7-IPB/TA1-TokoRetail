@@ -254,4 +254,48 @@ Kembalian                           Rp35.175
 
 ## 7. Screenshot Program
 
-_(Tempelkan screenshot jalannya program di sini: menu utama, daftar produk, transaksi + struk, laporan harian, stok menipis, produk terlaris, dan contoh penanganan error.)_
+### Tampilan Menu Utama
+![Menu Utama](md-image/PHOTO-2026-12-06-11-55-57.jpg)
+
+### Menu 1 — Tampilkan Semua Produk
+![Tampilkan Semua Produk](md-image/PHOTO-2026-12-06-11-57-11.jpg)
+
+### Menu 2 — Cari Produk (Berdasarkan Nama)
+![Cari Produk Berdasarkan Nama](md-image/PHOTO-2026-12-06-11-58-33.jpg)
+
+### Menu 2 — Cari Produk (Berdasarkan Kategori)
+![Cari Produk Berdasarkan Kategori](md-image/PHOTO-2026-12-06-12-00-19.jpg)
+
+### Menu 3 — Tambah Produk Baru
+![Tambah Produk Baru](md-image/PHOTO-2026-12-06-12-03-00.jpg)
+
+### Menu 4 — Tambah Stok Produk (Restock)
+![Tambah Stok Produk](md-image/PHOTO-2026-12-06-12-04-48.jpg)
+
+### Menu 5 — Transaksi Penjualan Baru (Transfer Bank & Diskon 5%)
+![Transaksi Penjualan Baru - Input Keranjang](md-image/PHOTO-2026-12-06-12-09-39.jpg)
+
+![Transaksi Penjualan Baru - Pembayaran Transfer dan Struk TRX-0001](md-image/PHOTO-2026-12-06-12-10-39.jpg)
+
+### Menu 5 — Transaksi Penjualan Baru (Pembayaran Tunai)
+![Transaksi Penjualan Baru - Pembayaran Tunai](md-image/PHOTO-2026-12-06-12-12-31.jpg)
+
+![Struk Pembayaran Tunai TRX-0002](md-image/PHOTO-2026-12-06-12-12-55.jpg)
+
+### Menu 6 — Riwayat Transaksi & Cetak Ulang Struk
+![Riwayat Transaksi dan Cetak Ulang Struk](md-image/PHOTO-2026-12-06-12-14-19.jpg)
+
+### Menu 7 — Ringkasan Penjualan Harian
+![Ringkasan Penjualan Harian](md-image/PHOTO-2026-12-06-12-14-51.jpg)
+
+### Menu 8 — Produk dengan Stok Menipis (< 10 Unit)
+![Produk dengan Stok Menipis](md-image/PHOTO-2026-12-06-12-15-21.jpg)
+
+### Menu 9 — 3 Produk Terlaris
+![3 Produk Terlaris](md-image/PHOTO-2026-12-06-12-15-45.jpg)
+
+### Menu 0 — Keluar
+![Keluar dari Aplikasi](md-image/PHOTO-2026-12-06-12-16-33.jpg)
+
+
+
